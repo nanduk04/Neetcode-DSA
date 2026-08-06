@@ -1,0 +1,9 @@
+class Solution:
+    def hasDuplicate(self, nums: List[int]) -> bool:
+        seen={}
+        for i,num in enumerate(nums):
+            if num in seen:
+                return True
+            else:
+                seen[num]=num    //ANYTHING WORKS INSTEAD OF THE 2ND NUM(like 1,true etc)
+        return False
